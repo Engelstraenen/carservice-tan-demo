@@ -3,7 +3,7 @@
 Inhalte stehen unten (SERVICES, CARS, GALLERY, FAQ). Rechtstexte/Ratgeber liegen in _texte/."""
 import os, re, html
 HERE = os.path.dirname(os.path.abspath(__file__))
-V = '25'  # Versionskennung gegen Browser-Cache: bei jeder Änderung hochzählen
+V = '26'  # Versionskennung gegen Browser-Cache: bei jeder Änderung hochzählen
 TEL, TELH = '0211 989 111 88', 'tel:+4921198911188'
 
 def ul(items): return '<ul class="ticks">' + ''.join(f'<li>{i}</li>' for i in items) + '</ul>'
@@ -84,7 +84,7 @@ def page(fn, title, body, desc='', active='', preload=''):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>{title} | Car Service TAN – Design-Entwurf</title>
+<title>{title} | Car Service TAN</title>
 <meta name="description" content="{desc or 'Tan GmbH, Lackiermeisterfachbetrieb in Düsseldorf: Lackiererei, Karosserie, Smart Repair, Felgenreparatur und Fahrzeugaufbereitung auf 3000 qm.'}">
 <link rel="preload" href="assets/fonts/mulish.woff2" as="font" type="font/woff2" crossorigin>
 {f'<link rel="preload" href="{preload}" as="image">' if preload else ''}
